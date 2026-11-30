@@ -35,7 +35,8 @@ CREATE TABLE Employee(
     hourly_rate         REAL
                         CHECK (hourly_rate IS NULL OR hourly_rate >= 0),
     bar_number          TEXT    UNIQUE,
-    CHECK ((job_role = 'Attorney') = (bar_number IS NOT NULL)) 
+    CHECK ((job_role = 'Attorney') = (bar_number IS NOT NULL)),
+    CHECK ((job_role IN ('Attorney', 'Paralegal')) = (hourly_rate IS NOT NULL))
 );
 
 CREATE TABLE PracticeArea(
