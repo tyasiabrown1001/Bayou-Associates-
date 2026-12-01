@@ -1,0 +1,565 @@
+COMMAND python3 main.py
+EXIT 0
+
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Client Management
+1. Add client
+2. Search / list clients
+3. View client details
+4. Update contact information
+5. Delete unused client
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Case Management
+1. Open a new case
+2. List cases
+3. View case details
+4. Update case details / status
+5. Assign an attorney
+6. Change Lead attorney
+7. Remove an attorney assignment
+8. Close a case
+9. Reopen a closed case
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Hearing and Document Management
+1. Add hearing
+2. View hearings
+3. Update hearing
+4. Delete hearing
+5. Add document
+6. View documents
+7. Update document
+8. Delete document
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Time Entry
+1. Add time entry
+2. View time entries
+3. Edit unbilled time entry
+4. Delete unbilled time entry
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+=== Billing Management ===
+1. Create invoice
+2. View invoices and balances
+3. Record payment
+4. Update draft invoice
+5. Delete draft invoice
+6. Mark invoice as sent
+0. Return to main menu
+Enter your choice: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: Reference date: 2026-12-01
+
+1. Open cases per attorney
+employee_id | attorney          | open_cases
+------------+-------------------+-----------
+6           | Noelle Williams   | 5         
+5           | Blair Johnson     | 4         
+2           | Casey Toussaint   | 4         
+1           | Jules Doucet      | 4         
+3           | Parker Robicheaux | 4         
+4           | Reese Joseph      | 4         
+7           | Micah Charles     | 3         
+8           | Amari Davis       | 0         
+
+Rows returned: 8
+
+2. Unpaid invoices over 30 days overdue
+invoice_id | client             | due_date   | remaining_balance
+-----------+--------------------+------------+------------------
+1          | Avery Landry       | 2026-05-27 | 455.0            
+3          | Jordan Batiste     | 2026-05-28 | 562.5            
+5          | Camille Thibodeaux | 2026-05-29 | 162.5            
+7          | Morgan Broussard   | 2026-05-30 | 825.0            
+9          | Taylor Fontenot    | 2026-05-31 | 682.5            
+11         | Sydney Guidry      | 2026-06-01 | 162.5            
+13         | Alexis LeBlanc     | 2026-06-02 | 796.25           
+15         | Riley Arceneaux    | 2026-06-03 | 300.0            
+17         | Quinn Richard      | 2026-06-04 | 438.75           
+19         | Devin Hebert       | 2026-06-05 | 625.0            
+2          | Avery Landry       | 2026-06-21 | 280.0            
+6          | Camille Thibodeaux | 2026-06-23 | 350.0            
+14         | Alexis LeBlanc     | 2026-06-27 | 490.0            
+18         | Quinn Richard      | 2026-06-29 | 180.0            
+31         | Tiana Charles      | 2026-10-18 | 1925.0           
+22         | Casey Boudreaux    | 2026-10-19 | 480.0            
+34         | Elliot Collins     | 2026-10-21 | 500.0            
+25         | Blair Doucet       | 2026-10-22 | 455.0            
+
+Rows returned: 18
+
+3. Billable hours by practice area
+practice_area    | billable_hours
+-----------------+---------------
+Family Law       | 70.0          
+Business Law     | 68.0          
+Estate Planning  | 65.0          
+Civil Litigation | 62.0          
+
+Rows returned: 4
+
+4. Upcoming hearings in the next 14 days
+hearing_id | hearing_date | hearing_time | case_title                           | court_name                                | assigned_attorneys                
+-----------+--------------+--------------+--------------------------------------+-------------------------------------------+-----------------------------------
+18         | 2026-12-01   | 09:00        | Broussard Civil Litigation Matter 04 | River Parish Family Court                 | Reese Joseph                      
+19         | 2026-12-03   | 10:00        | Fontenot Family Law Matter 05        | Louisiana Federal District Court (Sample) | Blair Johnson, Noelle Williams    
+20         | 2026-12-05   | 11:00        | Guidry Estate Planning Matter 06     | Baton Rouge Municipal Court (Sample)      | Noelle Williams, Micah Charles    
+21         | 2026-12-08   | 12:00        | LeBlanc Business Law Matter 07       | Capital District Civil Court              | Jules Doucet, Micah Charles       
+22         | 2026-12-12   | 13:00        | Arceneaux Civil Litigation Matter 08 | River Parish Family Court                 | Jules Doucet, Casey Toussaint     
+23         | 2026-12-14   | 14:00        | Richard Family Law Matter 09         | Louisiana Federal District Court (Sample) | Casey Toussaint, Parker Robicheaux
+
+Rows returned: 6
+
+5. Clients ranked by total billed
+billing_rank | client_id | client             | total_billed
+-------------+-----------+--------------------+-------------
+1            | 7         | Alexis LeBlanc     | 2450.0      
+2            | 13        | Parker Comeaux     | 2112.5      
+3            | 19        | Drew Johnson       | 2100.0      
+4            | 21        | Tiana Charles      | 1925.0      
+5            | 20        | Marcel Williams    | 1787.5      
+5            | 4         | Morgan Broussard   | 1787.5      
+5            | 25        | Sage Morris        | 1787.5      
+6            | 14        | Reese Duplantier   | 1575.0      
+7            | 11        | Jules Daigle       | 1512.5      
+8            | 1         | Avery Landry       | 1400.0      
+9            | 23        | Nia Green          | 1350.0      
+10           | 24        | Elliot Collins     | 1250.0      
+11           | 12        | Casey Boudreaux    | 1200.0      
+12           | 3         | Camille Thibodeaux | 1125.0      
+12           | 2         | Jordan Batiste     | 1125.0      
+12           | 9         | Quinn Richard      | 1125.0      
+13           | 5         | Taylor Fontenot    | 1050.0      
+14           | 17        | Micah Robicheaux   | 1000.0      
+14           | 8         | Riley Arceneaux    | 1000.0      
+15           | 16        | Noelle Toussaint   | 900.0       
+16           | 22        | Andre Davis        | 800.0       
+17           | 15        | Blair Doucet       | 700.0       
+18           | 18        | Amari Joseph       | 687.5       
+19           | 6         | Sydney Guidry      | 650.0       
+20           | 10        | Devin Hebert       | 625.0       
+
+Rows returned: 25
+
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: Goodbye.
+
+
+COMMAND python3 query_runner.py
+EXIT 0
+Reference date: 2026-12-01
+
+1. Open cases per attorney
+employee_id | attorney          | open_cases
+------------+-------------------+-----------
+6           | Noelle Williams   | 5         
+5           | Blair Johnson     | 4         
+2           | Casey Toussaint   | 4         
+1           | Jules Doucet      | 4         
+3           | Parker Robicheaux | 4         
+4           | Reese Joseph      | 4         
+7           | Micah Charles     | 3         
+8           | Amari Davis       | 0         
+
+Rows returned: 8
+
+2. Unpaid invoices over 30 days overdue
+invoice_id | client             | due_date   | remaining_balance
+-----------+--------------------+------------+------------------
+1          | Avery Landry       | 2026-05-27 | 455.0            
+3          | Jordan Batiste     | 2026-05-28 | 562.5            
+5          | Camille Thibodeaux | 2026-05-29 | 162.5            
+7          | Morgan Broussard   | 2026-05-30 | 825.0            
+9          | Taylor Fontenot    | 2026-05-31 | 682.5            
+11         | Sydney Guidry      | 2026-06-01 | 162.5            
+13         | Alexis LeBlanc     | 2026-06-02 | 796.25           
+15         | Riley Arceneaux    | 2026-06-03 | 300.0            
+17         | Quinn Richard      | 2026-06-04 | 438.75           
+19         | Devin Hebert       | 2026-06-05 | 625.0            
+2          | Avery Landry       | 2026-06-21 | 280.0            
+6          | Camille Thibodeaux | 2026-06-23 | 350.0            
+14         | Alexis LeBlanc     | 2026-06-27 | 490.0            
+18         | Quinn Richard      | 2026-06-29 | 180.0            
+31         | Tiana Charles      | 2026-10-18 | 1925.0           
+22         | Casey Boudreaux    | 2026-10-19 | 480.0            
+34         | Elliot Collins     | 2026-10-21 | 500.0            
+25         | Blair Doucet       | 2026-10-22 | 455.0            
+
+Rows returned: 18
+
+3. Billable hours by practice area
+practice_area    | billable_hours
+-----------------+---------------
+Family Law       | 70.0          
+Business Law     | 68.0          
+Estate Planning  | 65.0          
+Civil Litigation | 62.0          
+
+Rows returned: 4
+
+4. Upcoming hearings in the next 14 days
+hearing_id | hearing_date | hearing_time | case_title                           | court_name                                | assigned_attorneys                
+-----------+--------------+--------------+--------------------------------------+-------------------------------------------+-----------------------------------
+18         | 2026-12-01   | 09:00        | Broussard Civil Litigation Matter 04 | River Parish Family Court                 | Reese Joseph                      
+19         | 2026-12-03   | 10:00        | Fontenot Family Law Matter 05        | Louisiana Federal District Court (Sample) | Blair Johnson, Noelle Williams    
+20         | 2026-12-05   | 11:00        | Guidry Estate Planning Matter 06     | Baton Rouge Municipal Court (Sample)      | Noelle Williams, Micah Charles    
+21         | 2026-12-08   | 12:00        | LeBlanc Business Law Matter 07       | Capital District Civil Court              | Jules Doucet, Micah Charles       
+22         | 2026-12-12   | 13:00        | Arceneaux Civil Litigation Matter 08 | River Parish Family Court                 | Jules Doucet, Casey Toussaint     
+23         | 2026-12-14   | 14:00        | Richard Family Law Matter 09         | Louisiana Federal District Court (Sample) | Casey Toussaint, Parker Robicheaux
+
+Rows returned: 6
+
+5. Clients ranked by total billed
+billing_rank | client_id | client             | total_billed
+-------------+-----------+--------------------+-------------
+1            | 7         | Alexis LeBlanc     | 2450.0      
+2            | 13        | Parker Comeaux     | 2112.5      
+3            | 19        | Drew Johnson       | 2100.0      
+4            | 21        | Tiana Charles      | 1925.0      
+5            | 20        | Marcel Williams    | 1787.5      
+5            | 4         | Morgan Broussard   | 1787.5      
+5            | 25        | Sage Morris        | 1787.5      
+6            | 14        | Reese Duplantier   | 1575.0      
+7            | 11        | Jules Daigle       | 1512.5      
+8            | 1         | Avery Landry       | 1400.0      
+9            | 23        | Nia Green          | 1350.0      
+10           | 24        | Elliot Collins     | 1250.0      
+11           | 12        | Casey Boudreaux    | 1200.0      
+12           | 3         | Camille Thibodeaux | 1125.0      
+12           | 2         | Jordan Batiste     | 1125.0      
+12           | 9         | Quinn Richard      | 1125.0      
+13           | 5         | Taylor Fontenot    | 1050.0      
+14           | 17        | Micah Robicheaux   | 1000.0      
+14           | 8         | Riley Arceneaux    | 1000.0      
+15           | 16        | Noelle Toussaint   | 900.0       
+16           | 22        | Andre Davis        | 800.0       
+17           | 15        | Blair Doucet       | 700.0       
+18           | 18        | Amari Joseph       | 687.5       
+19           | 6         | Sydney Guidry      | 650.0       
+20           | 10        | Devin Hebert       | 625.0       
+
+Rows returned: 25
+
+
+COMMAND python3 verify_data.py --queries queries.sql
+EXIT 0
+Checking /tmp/bayou_final_x0ymz3d8/Bayou-Associates/bayou.db | reference date: 2026-12-01
+PASS: Database integrity
+PASS: Foreign keys
+PASS: Client count — 30 records; target 30
+PASS: Employee count — 13 records; target 13
+PASS: PracticeArea count — 4 records; target 4
+PASS: LegalCase count — 40 records; target 40
+PASS: CaseAssignment count — 52 records; target 52
+PASS: Court count — 4 records; target 4
+PASS: Hearing count — 25 records; target 25
+PASS: Document count — 60 records; target 60
+PASS: TimeEntry count — 120 records; target 120
+PASS: Invoice count — 35 records; target 35
+PASS: Payment count — 31 records; target 31
+PASS: Synthetic contact and ID formats
+PASS: Clients registered before their cases opened
+PASS: Required case close dates
+PASS: Case assignments exist and have exactly one lead
+PASS: Assignment date order and case bounds
+PASS: Attorney bar numbers and staff roles
+PASS: Birth dates, hire dates and client registration
+PASS: Case hearing dates
+PASS: Past hearing outcomes only
+PASS: Document dates and paths
+PASS: Work dates, assignment and hourly rates
+PASS: Billed entries reference invoices for the same case
+PASS: Invoice dates and billed work dates
+PASS: Every invoice matches its billed work total
+PASS: Payments dated correctly and within invoice totals
+PASS: Invoice statuses agree with balances and due dates
+PASS: An attorney has zero open cases — 1; expected at least 1
+PASS: Old invoices have unpaid balances — 18; expected at least 2
+PASS: All practice areas contain billable work — 4; expected at least 4
+PASS: Hearings fall inside the reporting window — 6; expected at least 4
+PASS: Clients have multiple non-draft invoices — 8; expected at least 3
+PASS: Ceionna's query file contains five queries
+PASS: Ceionna query 1 — 8 rows
+PASS: Ceionna query 2 — 18 rows
+PASS: Ceionna query 3 — 4 rows
+PASS: Ceionna query 4 — 6 rows
+PASS: Ceionna query 5 — 25 rows
+
+ALL CHECKS PASSED
+
+
+COMMAND python3 -m unittest discover -v
+EXIT 0
+Checking /tmp/tmp_8tqpo91/test_bayou.db | reference date: 2026-12-01
+PASS: Database integrity
+PASS: Foreign keys
+PASS: Client count — 30 records; target 30
+PASS: Employee count — 13 records; target 13
+PASS: PracticeArea count — 4 records; target 4
+PASS: LegalCase count — 40 records; target 40
+PASS: CaseAssignment count — 52 records; target 52
+PASS: Court count — 4 records; target 4
+PASS: Hearing count — 25 records; target 25
+PASS: Document count — 60 records; target 60
+PASS: TimeEntry count — 120 records; target 120
+PASS: Invoice count — 35 records; target 35
+PASS: Payment count — 31 records; target 31
+PASS: Synthetic contact and ID formats
+PASS: Clients registered before their cases opened
+PASS: Required case close dates
+PASS: Case assignments exist and have exactly one lead
+PASS: Assignment date order and case bounds
+PASS: Attorney bar numbers and staff roles
+PASS: Birth dates, hire dates and client registration
+PASS: Case hearing dates
+PASS: Past hearing outcomes only
+PASS: Document dates and paths
+PASS: Work dates, assignment and hourly rates
+PASS: Billed entries reference invoices for the same case
+PASS: Invoice dates and billed work dates
+PASS: Every invoice matches its billed work total
+PASS: Payments dated correctly and within invoice totals
+PASS: Invoice statuses agree with balances and due dates
+PASS: An attorney has zero open cases — 1; expected at least 1
+PASS: Old invoices have unpaid balances — 18; expected at least 2
+PASS: All practice areas contain billable work — 4; expected at least 4
+PASS: Hearings fall inside the reporting window — 6; expected at least 4
+PASS: Clients have multiple non-draft invoices — 8; expected at least 3
+PASS: Ceionna's query file contains five queries
+PASS: Ceionna query 1 — 8 rows
+PASS: Ceionna query 2 — 18 rows
+PASS: Ceionna query 3 — 4 rows
+PASS: Ceionna query 4 — 6 rows
+PASS: Ceionna query 5 — 25 rows
+
+ALL CHECKS PASSED
+test_01_invoice_total (test_billing.TestBilling.test_01_invoice_total) ... ok
+test_02_entries_marked_billed (test_billing.TestBilling.test_02_entries_marked_billed) ... ok
+test_03_prevent_double_billing (test_billing.TestBilling.test_03_prevent_double_billing) ... ok
+test_04_reject_empty_selection (test_billing.TestBilling.test_04_reject_empty_selection) ... ok
+test_05_reject_duplicate_entries (test_billing.TestBilling.test_05_reject_duplicate_entries) ... ok
+test_06_reject_wrong_case (test_billing.TestBilling.test_06_reject_wrong_case) ... ok
+test_07_partial_payment (test_billing.TestBilling.test_07_partial_payment) ... ok
+test_08_full_payment (test_billing.TestBilling.test_08_full_payment) ... ok
+test_09_reject_overpayment (test_billing.TestBilling.test_09_reject_overpayment) ... ok
+test_10_reject_negative_payment (test_billing.TestBilling.test_10_reject_negative_payment) ... ok
+test_11_reject_zero_payment (test_billing.TestBilling.test_11_reject_zero_payment) ... ok
+test_12_update_draft (test_billing.TestBilling.test_12_update_draft) ... ok
+test_13_delete_draft (test_billing.TestBilling.test_13_delete_draft) ... ok
+test_14_prevent_paid_invoice_deletion (test_billing.TestBilling.test_14_prevent_paid_invoice_deletion) ... ok
+test_15_prevent_paid_invoice_update (test_billing.TestBilling.test_15_prevent_paid_invoice_update) ... ok
+test_16_reject_invalid_due_date (test_billing.TestBilling.test_16_reject_invalid_due_date) ... ok
+test_17_reject_invalid_payment_method (test_billing.TestBilling.test_17_reject_invalid_payment_method) ... ok
+test_18_send_invoice (test_billing.TestBilling.test_18_send_invoice) ... ok
+test_19_multiple_payments (test_billing.TestBilling.test_19_multiple_payments) ... ok
+test_20_reject_invalid_invoice (test_billing.TestBilling.test_20_reject_invalid_invoice) ... ok
+test_client_to_full_payment (test_integration.IntegrationTests.test_client_to_full_payment) ... ok
+test_duplicate_key_missing_field_and_foreign_key (test_integration.IntegrationTests.test_duplicate_key_missing_field_and_foreign_key) ... ok
+test_employee_rate_constraint (test_integration.IntegrationTests.test_employee_rate_constraint) ... ok
+test_end_of_input_returns_from_main_menu (test_integration.IntegrationTests.test_end_of_input_returns_from_main_menu) ... ok
+test_main_menu_opens_all_five_interfaces (test_integration.IntegrationTests.test_main_menu_opens_all_five_interfaces) ... ok
+test_query_runner_from_command_line (test_integration.IntegrationTests.test_query_runner_from_command_line) ... ok
+test_query_totals_against_python_records (test_integration.IntegrationTests.test_query_totals_against_python_records) ... ok
+test_time_entry_preserves_outer_transaction (test_integration.IntegrationTests.test_time_entry_preserves_outer_transaction) ... ok
+test_time_menu_handles_bad_numeric_input (test_integration.IntegrationTests.test_time_menu_handles_bad_numeric_input) ... ok
+test_assign_and_duplicate_and_second_lead (test_person3.CaseTests.test_assign_and_duplicate_and_second_lead) ... ok
+test_cannot_remove_lead_or_unassign_before_logged_time (test_person3.CaseTests.test_cannot_remove_lead_or_unassign_before_logged_time) ... ok
+test_change_lead_demotes_old_lead (test_person3.CaseTests.test_change_lead_demotes_old_lead) ... ok
+test_open_case_creates_lead_assignment (test_person3.CaseTests.test_open_case_creates_lead_assignment) ... ok
+test_open_case_is_all_or_nothing (test_person3.CaseTests.test_open_case_is_all_or_nothing) ... ok
+test_open_case_rejects_invalid_references (test_person3.CaseTests.test_open_case_rejects_invalid_references) ... ok
+test_unassign_keeps_history_and_reassign_reuses_row (test_person3.CaseTests.test_unassign_keeps_history_and_reassign_reuses_row) ... ok
+test_update_close_and_reopen (test_person3.CaseTests.test_update_close_and_reopen) ... ok
+test_add_and_search (test_person3.ClientTests.test_add_and_search) ... ok
+test_add_rejects_bad_input (test_person3.ClientTests.test_add_rejects_bad_input) ... ok
+test_delete_unused_client_only (test_person3.ClientTests.test_delete_unused_client_only) ... ok
+test_update_contact_keeps_unchanged_fields (test_person3.ClientTests.test_update_contact_keeps_unchanged_fields) ... ok
+test_update_rejects_duplicate_email_and_missing_client (test_person3.ClientTests.test_update_rejects_duplicate_email_and_missing_client) ... ok
+test_foreign_keys_on_and_rows_by_name (test_person3.ConnectionTests.test_foreign_keys_on_and_rows_by_name) ... ok
+test_invalid_reference_rejected_by_database (test_person3.ConnectionTests.test_invalid_reference_rejected_by_database) ... ok
+test_missing_file_is_not_created (test_person3.ConnectionTests.test_missing_file_is_not_created) ... ok
+test_case_menu_open_view_and_invalid_input_does_not_crash (test_person3.MenuTests.test_case_menu_open_view_and_invalid_input_does_not_crash) ... ok
+test_client_menu_add_and_bad_choice (test_person3.MenuTests.test_client_menu_add_and_bad_choice) ... ok
+test_menus_return_on_end_of_input (test_person3.MenuTests.test_menus_return_on_end_of_input) ... ok
+test_actual_queries_when_available (test_person4.Person4Tests.test_actual_queries_when_available) ... ok
+test_change_rolls_back_when_sql_fails (test_person4.Person4Tests.test_change_rolls_back_when_sql_fails) ... ok
+test_cli_document_add_view_update_delete (test_person4.Person4Tests.test_cli_document_add_view_update_delete) ... ok
+test_cli_handles_invalid_choices_and_records (test_person4.Person4Tests.test_cli_handles_invalid_choices_and_records) ... ok
+test_cli_hearing_add_view_update_delete (test_person4.Person4Tests.test_cli_hearing_add_view_update_delete) ... ok
+test_cli_respects_cancelled_deletions (test_person4.Person4Tests.test_cli_respects_cancelled_deletions) ... ok
+test_closed_case_does_not_allow_future_hearing (test_person4.Person4Tests.test_closed_case_does_not_allow_future_hearing) ... ok
+test_closed_case_does_not_allow_late_document (test_person4.Person4Tests.test_closed_case_does_not_allow_late_document) ... ok
+test_document_add_and_detail (test_person4.Person4Tests.test_document_add_and_detail) ... ok
+test_document_bad_date_type_and_blank_fields (test_person4.Person4Tests.test_document_bad_date_type_and_blank_fields) ... ok
+test_document_delete (test_person4.Person4Tests.test_document_delete) ... ok
+test_document_invalid_references (test_person4.Person4Tests.test_document_invalid_references) ... ok
+test_document_update_keeps_other_fields (test_person4.Person4Tests.test_document_update_keeps_other_fields) ... ok
+test_document_views_by_case_and_all (test_person4.Person4Tests.test_document_views_by_case_and_all) ... ok
+test_failed_rebuild_preserves_existing_database (test_person4.Person4Tests.test_failed_rebuild_preserves_existing_database) ... ok
+test_generator_is_repeatable (test_person4.Person4Tests.test_generator_is_repeatable) ... ok
+test_generator_rejects_paths_that_are_not_database_files (test_person4.Person4Tests.test_generator_rejects_paths_that_are_not_database_files) ... ok
+test_hearing_add_and_detail (test_person4.Person4Tests.test_hearing_add_and_detail) ... ok
+test_hearing_bad_dates_times_and_outcomes (test_person4.Person4Tests.test_hearing_bad_dates_times_and_outcomes) ... ok
+test_hearing_delete (test_person4.Person4Tests.test_hearing_delete) ... ok
+test_hearing_invalid_case_and_court (test_person4.Person4Tests.test_hearing_invalid_case_and_court) ... ok
+test_hearing_outcome_can_be_cleared (test_person4.Person4Tests.test_hearing_outcome_can_be_cleared) ... ok
+test_hearing_update_keeps_original_values (test_person4.Person4Tests.test_hearing_update_keeps_original_values) ... ok
+test_hearing_views_by_case_and_all (test_person4.Person4Tests.test_hearing_views_by_case_and_all) ... ok
+test_input_helpers_reprompt_and_keep_existing_values (test_person4.Person4Tests.test_input_helpers_reprompt_and_keep_existing_values) ... ok
+test_menu_rejects_connection_without_foreign_key_enforcement (test_person4.Person4Tests.test_menu_rejects_connection_without_foreign_key_enforcement) ... ok
+test_missing_record_update_delete_fail_safely (test_person4.Person4Tests.test_missing_record_update_delete_fail_safely) ... ok
+test_open_connection_enforces_foreign_keys (test_person4.Person4Tests.test_open_connection_enforces_foreign_keys) ... ok
+test_own_change_does_not_commit_outer_transaction (test_person4.Person4Tests.test_own_change_does_not_commit_outer_transaction) ... ok
+test_require_record_checks_allowed_types_and_existence (test_person4.Person4Tests.test_require_record_checks_allowed_types_and_existence) ... ok
+test_sample_database_verifies (test_person4.Person4Tests.test_sample_database_verifies) ... ok
+test_sql_parameters_protect_document_title (test_person4.Person4Tests.test_sql_parameters_protect_document_title) ... ok
+test_today_hearing_can_have_outcome (test_person4.Person4Tests.test_today_hearing_can_have_outcome) ... ok
+test_validator_rejects_bad_date_time_and_ids (test_person4.Person4Tests.test_validator_rejects_bad_date_time_and_ids) ... ok
+test_verifier_catches_bad_invoice_total (test_person4.Person4Tests.test_verifier_catches_bad_invoice_total) ... ok
+test_verifier_catches_client_registered_after_case (test_person4.Person4Tests.test_verifier_catches_client_registered_after_case) ... ok
+test_add_entry_saves_rate_and_status (test_person5.Person5Tests.test_add_entry_saves_rate_and_status) ... ok
+test_assignment_dates_are_checked (test_person5.Person5Tests.test_assignment_dates_are_checked) ... ok
+test_billable_hours_query (test_person5.Person5Tests.test_billable_hours_query) ... ok
+test_blank_description_is_rejected (test_person5.Person5Tests.test_blank_description_is_rejected) ... ok
+test_delete_unbilled_entry (test_person5.Person5Tests.test_delete_unbilled_entry) ... ok
+test_edit_keeps_original_rate (test_person5.Person5Tests.test_edit_keeps_original_rate) ... ok
+test_failed_add_does_not_save_a_row (test_person5.Person5Tests.test_failed_add_does_not_save_a_row) ... ok
+test_invalid_date_is_rejected (test_person5.Person5Tests.test_invalid_date_is_rejected) ... ok
+test_invalid_hours_are_rejected (test_person5.Person5Tests.test_invalid_hours_are_rejected) ... ok
+test_missing_case_is_rejected (test_person5.Person5Tests.test_missing_case_is_rejected) ... ok
+test_missing_entries_are_rejected (test_person5.Person5Tests.test_missing_entries_are_rejected) ... ok
+test_missing_rate_is_rejected (test_person5.Person5Tests.test_missing_rate_is_rejected) ... ok
+test_open_cases_query (test_person5.Person5Tests.test_open_cases_query) ... ok
+test_overdue_invoice_query (test_person5.Person5Tests.test_overdue_invoice_query) ... ok
+test_protected_entries_cannot_be_changed (test_person5.Person5Tests.test_protected_entries_cannot_be_changed) ... ok
+test_top_clients_query (test_person5.Person5Tests.test_top_clients_query) ... ok
+test_unassigned_employee_is_rejected (test_person5.Person5Tests.test_unassigned_employee_is_rejected) ... ok
+test_upcoming_hearings_query (test_person5.Person5Tests.test_upcoming_hearings_query) ... ok
+
+----------------------------------------------------------------------
+Ran 102 tests in 0.181s
+
+OK
+
+
+COMMAND python3 generate_data.py
+EXIT 0
+Created /tmp/bayou_final_x0ymz3d8/Bayou-Associates/bayou.db using seed 4402 (data through 2026-11-24; query date 2026-12-01).
+Client: 30
+Employee: 13
+PracticeArea: 4
+LegalCase: 40
+CaseAssignment: 52
+Court: 4
+Hearing: 25
+Document: 60
+Invoice: 35
+TimeEntry: 120
+Payment: 31
+
+
+COMMAND python3 verify_data.py --queries queries.sql
+EXIT 0
+Checking /tmp/bayou_final_x0ymz3d8/Bayou-Associates/bayou.db | reference date: 2026-12-01
+PASS: Database integrity
+PASS: Foreign keys
+PASS: Client count — 30 records; target 30
+PASS: Employee count — 13 records; target 13
+PASS: PracticeArea count — 4 records; target 4
+PASS: LegalCase count — 40 records; target 40
+PASS: CaseAssignment count — 52 records; target 52
+PASS: Court count — 4 records; target 4
+PASS: Hearing count — 25 records; target 25
+PASS: Document count — 60 records; target 60
+PASS: TimeEntry count — 120 records; target 120
+PASS: Invoice count — 35 records; target 35
+PASS: Payment count — 31 records; target 31
+PASS: Synthetic contact and ID formats
+PASS: Clients registered before their cases opened
+PASS: Required case close dates
+PASS: Case assignments exist and have exactly one lead
+PASS: Assignment date order and case bounds
+PASS: Attorney bar numbers and staff roles
+PASS: Birth dates, hire dates and client registration
+PASS: Case hearing dates
+PASS: Past hearing outcomes only
+PASS: Document dates and paths
+PASS: Work dates, assignment and hourly rates
+PASS: Billed entries reference invoices for the same case
+PASS: Invoice dates and billed work dates
+PASS: Every invoice matches its billed work total
+PASS: Payments dated correctly and within invoice totals
+PASS: Invoice statuses agree with balances and due dates
+PASS: An attorney has zero open cases — 1; expected at least 1
+PASS: Old invoices have unpaid balances — 18; expected at least 2
+PASS: All practice areas contain billable work — 4; expected at least 4
+PASS: Hearings fall inside the reporting window — 6; expected at least 4
+PASS: Clients have multiple non-draft invoices — 8; expected at least 3
+PASS: Ceionna's query file contains five queries
+PASS: Ceionna query 1 — 8 rows
+PASS: Ceionna query 2 — 18 rows
+PASS: Ceionna query 3 — 4 rows
+PASS: Ceionna query 4 — 6 rows
+PASS: Ceionna query 5 — 25 rows
+
+ALL CHECKS PASSED

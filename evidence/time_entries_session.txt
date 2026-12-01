@@ -1,0 +1,26 @@
+
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Time Entry
+1. Add time entry
+2. View time entries
+3. Edit unbilled time entry
+4. Delete unbilled time entry
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: Goodbye.

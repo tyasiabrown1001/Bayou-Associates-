@@ -37,7 +37,7 @@ class Person3Base(unittest.TestCase):
               (1, 'Ada', 'Lead', '1980-01-01', '225-555-0101', 'ada@bayou.test', '2020-01-01', 'TRUE', 'Attorney', 250, 'LA1'),
               (2, 'Ben', 'Second', '1985-01-01', '225-555-0102', 'ben@bayou.test', '2020-01-01', 'TRUE', 'Attorney', 200, 'LA2'),
               (3, 'Cal', 'Gone', '1970-01-01', '225-555-0103', 'cal@bayou.test', '2010-01-01', 'FALSE', 'Attorney', 300, 'LA3'),
-              (4, 'Dee', 'Para', '1990-01-01', '225-555-0104', 'dee@bayou.test', '2021-01-01', 'TRUE', 'Paralegal', NULL, NULL);
+              (4, 'Dee', 'Para', '1990-01-01', '225-555-0104', 'dee@bayou.test', '2021-01-01', 'TRUE', 'Paralegal', 100, NULL);
             INSERT INTO Client (client_id, government_id_last4, first_name, last_name, dob, phone, email, address)
               VALUES (1, '1234', 'Rita', 'Boudreaux', '1975-05-05', '225-555-0001', 'rita@example.com', '1 Main St, Baton Rouge, LA');
         """)
