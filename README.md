@@ -1,4 +1,4 @@
-# Bayou-Associates-
+# Bayou Associates
 
 You need Python 3.9 or newer. No extra packages are needed.
 
@@ -33,4 +33,3 @@ python3 verify_data.py --queries queries.sql
 You do not need to push your own database because generate_data.py creates it locally. Running generate_data.py again replaces the database and any changes you made.
 
 The final submission ZIP includes the populated database. The report PDF is submitted separately.
-```
