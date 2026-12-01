@@ -2,10 +2,10 @@
 
 The combined application passed 102 automated tests using the final schema.
 
-- Brandon's client, case, and connection tests — 19 passed.
-- Joy's data and hearing/document tests — 36 passed.
-- Ceionna's queries and time-entry tests — 18 passed.
-- Azaria's billing tests — 20 passed.
+- Brandon's client, case, and connection tests - 19 passed.
+- Joy's data and hearing/document tests - 36 passed.
+- Ceionna's queries and time-entry tests - 18 passed.
+- Azaria's billing tests - 20 passed.
 - Combined application and workflow tests - 9 passed.
 
 Run them with python3 -m unittest discover -v.
@@ -21,11 +21,11 @@ All five menus open from main.py and return to it. The main menu handles an inva
 
 The fixed reference date is December 1, 2026. All five queries ran against the generated final database.
 
-1. Open cases — 8 attorneys, including one with zero open cases.
-2. Overdue invoices — 18 invoices with positive unpaid balances more than 30 days overdue.
-3. Billable hours — 4 practice areas, excluding Written Off entries.
-4. Hearings — 6 hearings from December 1 through December 14.
-5. Client billing totals — 25 clients with non-draft invoices, ranked by total amount.
+1. Open cases - 8 attorneys, including one with zero open cases.
+2. Overdue invoices - 18 invoices with positive unpaid balances more than 30 days overdue.
+3. Billable hours - 4 practice areas, excluding Written Off entries.
+4. Hearings - 6 hearings from December 1 through December 14.
+5. Client billing totals - 25 clients with non-draft invoices, ranked by total amount.
 
 An independent Python calculation over the raw case, assignment, invoice, payment, time-entry, and hearing records matched the query counts and totals. Unit tests also verify the hearing window boundaries, multiple invoice payments, draft exclusion, and an invoice exactly 30 days overdue.
 
