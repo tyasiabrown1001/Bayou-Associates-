@@ -6,7 +6,7 @@ The combined application passed 102 automated tests using the final schema.
 - Joy's data and hearing/document tests — 36 passed.
 - Ceionna's queries and time-entry tests — 18 passed.
 - Azaria's billing tests — 20 passed.
-- Combined application and workflow tests — 9 passed.
+- Combined application and workflow tests - 9 passed.
 
 Run them with python3 -m unittest discover -v.
 Tests use temporary databases and leave the packaged sample database unchanged.
@@ -44,5 +44,3 @@ The schema now has 11 tables. The generated database has 30 clients, 13 employee
 See evidence/automated_tests.txt, evidence/data_verification.txt, and evidence/query_outputs.txt. The PNG illustrations were rendered from actual application menu output. Full captured menu sessions are also included.
 
 Final packaging is checked by extracting the ZIP into a new folder, running the application and queries, checking data integrity, rebuilding the sample data, and running all tests there.
-
-Gradescope submission and verification remain for the team member uploading the files.
