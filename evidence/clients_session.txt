@@ -1,0 +1,27 @@
+
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: 
+Client Management
+1. Add client
+2. Search / list clients
+3. View client details
+4. Update contact information
+5. Delete unused client
+0. Return
+Choose an option: 
+Bayou & Associates
+1. Clients
+2. Cases
+3. Hearings and documents
+4. Time entries
+5. Billing and payments
+6. Run five queries
+0. Exit
+Choose an option: Goodbye.

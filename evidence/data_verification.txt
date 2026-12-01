@@ -1,0 +1,43 @@
+Checking /workspace/scratch/e3eb5dbce3ab/output/Bayou-Associates/bayou.db | reference date: 2026-12-01
+PASS: Database integrity
+PASS: Foreign keys
+PASS: Client count — 30 records; target 30
+PASS: Employee count — 13 records; target 13
+PASS: PracticeArea count — 4 records; target 4
+PASS: LegalCase count — 40 records; target 40
+PASS: CaseAssignment count — 52 records; target 52
+PASS: Court count — 4 records; target 4
+PASS: Hearing count — 25 records; target 25
+PASS: Document count — 60 records; target 60
+PASS: TimeEntry count — 120 records; target 120
+PASS: Invoice count — 35 records; target 35
+PASS: Payment count — 31 records; target 31
+PASS: Synthetic contact and ID formats
+PASS: Clients registered before their cases opened
+PASS: Required case close dates
+PASS: Case assignments exist and have exactly one lead
+PASS: Assignment date order and case bounds
+PASS: Attorney bar numbers and staff roles
+PASS: Birth dates, hire dates and client registration
+PASS: Case hearing dates
+PASS: Past hearing outcomes only
+PASS: Document dates and paths
+PASS: Work dates, assignment and hourly rates
+PASS: Billed entries reference invoices for the same case
+PASS: Invoice dates and billed work dates
+PASS: Every invoice matches its billed work total
+PASS: Payments dated correctly and within invoice totals
+PASS: Invoice statuses agree with balances and due dates
+PASS: An attorney has zero open cases — 1; expected at least 1
+PASS: Old invoices have unpaid balances — 18; expected at least 2
+PASS: All practice areas contain billable work — 4; expected at least 4
+PASS: Hearings fall inside the reporting window — 6; expected at least 4
+PASS: Clients have multiple non-draft invoices — 8; expected at least 3
+PASS: Ceionna's query file contains five queries
+PASS: Ceionna query 1 — 8 rows
+PASS: Ceionna query 2 — 18 rows
+PASS: Ceionna query 3 — 4 rows
+PASS: Ceionna query 4 — 6 rows
+PASS: Ceionna query 5 — 25 rows
+
+ALL CHECKS PASSED

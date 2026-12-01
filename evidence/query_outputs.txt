@@ -1,0 +1,92 @@
+Reference date: 2026-12-01
+
+1. Open cases per attorney
+employee_id | attorney          | open_cases
+------------+-------------------+-----------
+6           | Noelle Williams   | 5         
+5           | Blair Johnson     | 4         
+2           | Casey Toussaint   | 4         
+1           | Jules Doucet      | 4         
+3           | Parker Robicheaux | 4         
+4           | Reese Joseph      | 4         
+7           | Micah Charles     | 3         
+8           | Amari Davis       | 0         
+
+Rows returned: 8
+
+2. Unpaid invoices over 30 days overdue
+invoice_id | client             | due_date   | remaining_balance
+-----------+--------------------+------------+------------------
+1          | Avery Landry       | 2026-05-27 | 455.0            
+3          | Jordan Batiste     | 2026-05-28 | 562.5            
+5          | Camille Thibodeaux | 2026-05-29 | 162.5            
+7          | Morgan Broussard   | 2026-05-30 | 825.0            
+9          | Taylor Fontenot    | 2026-05-31 | 682.5            
+11         | Sydney Guidry      | 2026-06-01 | 162.5            
+13         | Alexis LeBlanc     | 2026-06-02 | 796.25           
+15         | Riley Arceneaux    | 2026-06-03 | 300.0            
+17         | Quinn Richard      | 2026-06-04 | 438.75           
+19         | Devin Hebert       | 2026-06-05 | 625.0            
+2          | Avery Landry       | 2026-06-21 | 280.0            
+6          | Camille Thibodeaux | 2026-06-23 | 350.0            
+14         | Alexis LeBlanc     | 2026-06-27 | 490.0            
+18         | Quinn Richard      | 2026-06-29 | 180.0            
+31         | Tiana Charles      | 2026-10-18 | 1925.0           
+22         | Casey Boudreaux    | 2026-10-19 | 480.0            
+34         | Elliot Collins     | 2026-10-21 | 500.0            
+25         | Blair Doucet       | 2026-10-22 | 455.0            
+
+Rows returned: 18
+
+3. Billable hours by practice area
+practice_area    | billable_hours
+-----------------+---------------
+Family Law       | 70.0          
+Business Law     | 68.0          
+Estate Planning  | 65.0          
+Civil Litigation | 62.0          
+
+Rows returned: 4
+
+4. Upcoming hearings in the next 14 days
+hearing_id | hearing_date | hearing_time | case_title                           | court_name                                | assigned_attorneys                
+-----------+--------------+--------------+--------------------------------------+-------------------------------------------+-----------------------------------
+18         | 2026-12-01   | 09:00        | Broussard Civil Litigation Matter 04 | River Parish Family Court                 | Reese Joseph                      
+19         | 2026-12-03   | 10:00        | Fontenot Family Law Matter 05        | Louisiana Federal District Court (Sample) | Blair Johnson, Noelle Williams    
+20         | 2026-12-05   | 11:00        | Guidry Estate Planning Matter 06     | Baton Rouge Municipal Court (Sample)      | Noelle Williams, Micah Charles    
+21         | 2026-12-08   | 12:00        | LeBlanc Business Law Matter 07       | Capital District Civil Court              | Jules Doucet, Micah Charles       
+22         | 2026-12-12   | 13:00        | Arceneaux Civil Litigation Matter 08 | River Parish Family Court                 | Jules Doucet, Casey Toussaint     
+23         | 2026-12-14   | 14:00        | Richard Family Law Matter 09         | Louisiana Federal District Court (Sample) | Casey Toussaint, Parker Robicheaux
+
+Rows returned: 6
+
+5. Clients ranked by total billed
+billing_rank | client_id | client             | total_billed
+-------------+-----------+--------------------+-------------
+1            | 7         | Alexis LeBlanc     | 2450.0      
+2            | 13        | Parker Comeaux     | 2112.5      
+3            | 19        | Drew Johnson       | 2100.0      
+4            | 21        | Tiana Charles      | 1925.0      
+5            | 20        | Marcel Williams    | 1787.5      
+5            | 4         | Morgan Broussard   | 1787.5      
+5            | 25        | Sage Morris        | 1787.5      
+6            | 14        | Reese Duplantier   | 1575.0      
+7            | 11        | Jules Daigle       | 1512.5      
+8            | 1         | Avery Landry       | 1400.0      
+9            | 23        | Nia Green          | 1350.0      
+10           | 24        | Elliot Collins     | 1250.0      
+11           | 12        | Casey Boudreaux    | 1200.0      
+12           | 3         | Camille Thibodeaux | 1125.0      
+12           | 2         | Jordan Batiste     | 1125.0      
+12           | 9         | Quinn Richard      | 1125.0      
+13           | 5         | Taylor Fontenot    | 1050.0      
+14           | 17        | Micah Robicheaux   | 1000.0      
+14           | 8         | Riley Arceneaux    | 1000.0      
+15           | 16        | Noelle Toussaint   | 900.0       
+16           | 22        | Andre Davis        | 800.0       
+17           | 15        | Blair Doucet       | 700.0       
+18           | 18        | Amari Joseph       | 687.5       
+19           | 6         | Sydney Guidry      | 650.0       
+20           | 10        | Devin Hebert       | 625.0       
+
+Rows returned: 25
